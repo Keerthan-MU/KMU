@@ -1,0 +1,4 @@
+mkdir -p ~/git-exam/prog4 && cd ~/git-exam/prog4
+git clone https://github.com/Keerthan-MU/GitLab.git
+cd GitLab
+git remote -v
