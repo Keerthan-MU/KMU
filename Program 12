@@ -1,0 +1,15 @@
+mkdir -p ~/git-exam/prog12 && cd ~/git-exam/prog12
+git init
+git branch -M main
+echo "Good line" > data.txt
+git add data.txt
+git commit -m "Good commit by Keerthan-MU"
+
+echo "Bad line to undo" >> data.txt
+git add data.txt
+git commit -m "Commit to revert by Keerthan-MU"
+
+TARGET_COMMIT=$(git rev-parse HEAD)
+git revert --no-edit "$TARGET_COMMIT"
+git status
+git log --oneline
