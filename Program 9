@@ -1,0 +1,12 @@
+mkdir -p ~/git-exam/prog9 && cd ~/git-exam/prog9
+git init
+git branch -M main
+echo "Keerthan-MU commit details test" > info.txt
+git add info.txt
+git commit -m "Inspect commit by Keerthan-MU"
+
+COMMIT_ID=$(git rev-parse HEAD)
+
+git show "$COMMIT_ID"
+git show --no-patch "$COMMIT_ID"
+git show -s --format="%H%n%an%n%ae%n%ad%n%s" "$COMMIT_ID"
