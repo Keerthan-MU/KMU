@@ -1,0 +1,8 @@
+git config --list
+git remote -v
+git remote remove origin
+git config --global user.name "Keerthan-MU"
+git config --global user.email "keerthanmakki@gmail.com"
+git credential-manager reject https://github.com 2>/dev/null || true
+git remote add origin https://github.com/Keerthan-MU/GitLab.git
+git remote -v
