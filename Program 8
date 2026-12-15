@@ -1,0 +1,19 @@
+mkdir -p ~/git-exam/prog8 && cd ~/git-exam/prog8
+git init
+git branch -M main
+echo "Base" > base.txt
+git add base.txt
+git commit -m "Base commit"
+
+git switch -c source-branch
+echo "A" > work.txt && git add work.txt && git commit -m "Commit A"
+echo "B" >> work.txt && git add work.txt && git commit -m "Commit B"
+echo "C" >> work.txt && git add work.txt && git commit -m "Commit C"
+echo "D" >> work.txt && git add work.txt && git commit -m "Commit D"
+
+git log source-branch --oneline
+git switch main
+
+
+git cherry-pick <B_HASH>^..<D_HASH>
+git log --oneline --graph --all
