@@ -1,0 +1,12 @@
+mkdir -p ~/git-exam/prog7 && cd ~/git-exam/prog7
+git init
+git branch -M main
+echo "Release 1.0 by Keerthan-MU" > release.txt
+git add release.txt
+git commit -m "Prepare v1.0 release"
+git log --oneline
+git tag v1.0
+git tag
+git show v1.0
+git remote add origin https://github.com/Keerthan-MU/GitLab.git
+git push origin v1.0
