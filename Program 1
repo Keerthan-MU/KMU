@@ -1,0 +1,11 @@
+mkdir -p ~/git-exam/prog1 && cd ~/git-exam/prog1
+git init
+git branch -M main
+echo "# GitLab - Keerthan-MU" > README.md
+git status
+git add README.md
+git status
+git commit -m "Initial commit by Keerthan-MU"
+git remote add origin https://github.com/Keerthan-MU/GitLab.git
+git push -u origin main
+git log
