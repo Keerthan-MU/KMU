@@ -1,0 +1,14 @@
+mkdir -p ~/git-exam/prog6 && cd ~/git-exam/prog6
+git init
+git branch -M main
+echo "Start" > main.txt
+git add main.txt
+git commit -m "Initial commit on main by Keerthan-MU"
+git switch -c feature-branch
+echo "Feature update" > feature.txt
+git add feature.txt
+git commit -m "Commit on feature-branch by Keerthan-MU"
+git switch main
+git merge --no-ff feature-branch -m "Merge feature-branch into main for GitLab"
+git remote add origin https://github.com/Keerthan-MU/GitLab.git
+git log --oneline --graph
