@@ -1,0 +1,15 @@
+mkdir -p ~/git-exam/prog3 && cd ~/git-exam/prog3
+git init
+git branch -M main
+echo "Initial content" > notes.txt
+git add notes.txt
+git commit -m "Initial commit by Keerthan-MU"
+git switch -c feature-branch
+echo "Uncommitted draft by Keerthan-MU" >> notes.txt
+git status
+git stash
+git switch main
+git switch feature-branch
+git stash apply
+git status
+git stash list
